@@ -1,0 +1,9 @@
+Build image
+
+docker build -f Dockerfile.fat -t img-classifier-fat .
+docker build -f Dockerfile.slim -t img-classifier-slim .
+
+Run containers on example image
+example image path: img/example.jpg
+docker run --rm -v ${PWD}/img:/images img-classifier-slim /images/example.jpg
+
